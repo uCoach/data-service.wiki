@@ -10,7 +10,7 @@
     "password": {password already encrypted},
     "twitterUsername": {twitter username without @}
   }
-* RESPONSE:
+* Response:
      {
         "twitterUsername": "jonsnow",
         "firstname": "John",
@@ -26,7 +26,7 @@
 ====Get user by id
 * Request: GET /user/{userid}
 * Require Authorization: Yes
-* RESPONSE:
+* Response:
     {
         "twitterUsername": "jonsnow",
         "firstname": "John",
@@ -42,7 +42,7 @@
 ====Get user by email
 * Request: GET /user/email/{email}
 * Require Authorization: Yes
-* RESPONSE:
+* Response:
     {
         "twitterUsername": "jonsnow",
         "firstname": "John",
