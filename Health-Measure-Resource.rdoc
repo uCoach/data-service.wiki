@@ -33,7 +33,7 @@
 
 ====Get Health Measures by type and user (and possible to filter by time window)
 * Request: GET /data/measure/type/{typeId}/user/{userId}
-* Params: fromDate [string], toDate [string]
+* Query Parameters: fromDate [string], toDate [string]
 * Require Authorization: Yes
 * Produces: application/json
 * Response:
