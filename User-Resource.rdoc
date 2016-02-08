@@ -1,6 +1,4 @@
-== User Resource
-
-===Registers a new User
+====Registers a new User
 * Request: POST /data/user
 * Require Authorization: Yes
 * Body:
@@ -25,7 +23,7 @@
         "lastname": "Snow"
    }
 
-===Get user by id
+====Get user by id
 * Request: GET /user/{userid}
 * Require Authorization: Yes
 * RESPONSE:
@@ -41,7 +39,7 @@
         "lastname": "Snow"
    }
 
-===Get user by email
+====Get user by email
 * Request: GET /user/email/{email}
 * Require Authorization: Yes
 * RESPONSE:
