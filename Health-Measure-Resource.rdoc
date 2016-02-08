@@ -29,32 +29,32 @@
     {
         "status": 200,
         "message": "Measure Deleted"
-   }
+    }
 
 ====Get Health Measure list by type and user
 * Request: GET /data/measure/type/{typeId}/user/{userId}
 * Require Authorization: Yes
 * Produces: application/json
 * Response:
-   [
-    {
-    "id": 3,
-    "value": 200,
-    "createdDate": "2016-02-08",
-    "hmType": {
+    [
+     {
       "id": 3,
-      "name": "steps",
-      "units": "steps"
-    }
-   },
-   {
-    "id": 3,
-    "value": 200,
-    "createdDate": "2016-02-08",
-    "hmType": {
+      "value": 200,
+      "createdDate": "2016-02-08",
+      "hmType": {
+        "id": 3,
+        "name": "steps",
+        "units": "steps"
+       }
+     },
+     {
       "id": 3,
-      "name": "steps",
-      "units": "steps"
-    }
-   }
-  ]
+      "value": 200,
+      "createdDate": "2016-02-08",
+      "hmType": {
+        "id": 3,
+        "name": "steps",
+        "units": "steps"
+       }
+     }
+   ]
