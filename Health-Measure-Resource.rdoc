@@ -11,7 +11,7 @@
     "userId": {user id}
    }
 * Response:
-  {
+   {
     "id": 3,
     "value": 200,
     "createdDate": "2016-02-08",
@@ -20,7 +20,7 @@
       "name": "steps",
       "units": "steps"
     }
-  }
+   }
 
 ====Delete Health Measure
 * Request: DELETE /data/measure/{measureId}
