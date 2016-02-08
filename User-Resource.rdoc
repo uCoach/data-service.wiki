@@ -1,4 +1,4 @@
-====Registers a new User
+====Register a new User
 * Request: POST /data/user
 * Require Authorization: Yes
 * Body:
