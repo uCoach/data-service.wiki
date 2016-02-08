@@ -1,3 +1,0 @@
-The data service is a wrapper service that integrates internal-data-service and external-data-service and provides a REST interface to the System Logic Layer.
-
-In the following pages we can find a description of each resource.
