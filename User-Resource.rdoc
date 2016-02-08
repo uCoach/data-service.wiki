@@ -25,7 +25,7 @@
         "lastname": "Snow"
    }
 
-====Get user by id
+====Get User by id
 * Request: GET /data/user/{userid}
 * Require Authorization: Yes
 * Produces: application/json
@@ -42,7 +42,7 @@
         "lastname": "Snow"
    }
 
-====Get user by email
+====Get User by email
 * Request: GET /data/user/email/{email}
 * Require Authorization: Yes
 * Produces: application/json
@@ -58,3 +58,13 @@
         "email": "johnrwjonfe@mail.coa",
         "lastname": "Snow"
    }
+
+====Get Google authorization url by User
+* Request: GET /data/{userId}/google/authorization
+* Require Authorization: Yes
+* Produces: application/json
+* Response:
+    {
+       "status": 200
+       "location": "http://google.authorization-url"
+    }
