@@ -11,7 +11,7 @@
     "birthdate": {birthday format yyyy-mm-dd},
     "password": {password already encrypted},
     "twitterUsername": {twitter username without @}
-  }
+   }
 * Response:
      {
         "twitterUsername": "jonsnow",
