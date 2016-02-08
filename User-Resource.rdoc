@@ -1,6 +1,8 @@
 ====Register a new User
 * Request: POST /data/user
 * Require Authorization: Yes
+* Accepts: application/json
+* Produces: application/json
 * Body:
    {
     "firstname": {first name},
@@ -26,6 +28,7 @@
 ====Get user by id
 * Request: GET /user/{userid}
 * Require Authorization: Yes
+* Produces: application/json
 * Response:
     {
         "twitterUsername": "jonsnow",
@@ -42,6 +45,7 @@
 ====Get user by email
 * Request: GET /user/email/{email}
 * Require Authorization: Yes
+* Produces: application/json
 * Response:
     {
         "twitterUsername": "jonsnow",
