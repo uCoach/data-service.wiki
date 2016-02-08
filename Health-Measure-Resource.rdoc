@@ -9,7 +9,7 @@
     "createdDate": {date format yyyy-mm-dd},
     "type": {type id},
     "userId": {user id}
-  }
+   }
 * Response:
   {
     "id": 3,
@@ -46,8 +46,8 @@
       "name": "steps",
       "units": "steps"
     }
-  },
-  {
+   },
+   {
     "id": 3,
     "value": 200,
     "createdDate": "2016-02-08",
@@ -56,5 +56,5 @@
       "name": "steps",
       "units": "steps"
     }
-  }
-]
+   }
+  ]
