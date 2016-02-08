@@ -1,0 +1,60 @@
+====Register a new Health Measure
+* Request: POST /data/measure
+* Require Authorization: Yes
+* Accepts: application/json
+* Produces: application/json
+* Body:
+   {
+    "value": {value},
+    "createdDate": {date format yyyy-mm-dd},
+    "type": {type id},
+    "userId": {user id}
+  }
+* Response:
+  {
+    "id": 3,
+    "value": 200,
+    "createdDate": "2016-02-08",
+    "hmType": {
+      "id": 3,
+      "name": "steps",
+      "units": "steps"
+    }
+  }
+
+====Delete Health Measure
+* Request: DELETE /data/measure/{measureId}
+* Require Authorization: Yes
+* Response:
+    {
+        "status": 200,
+        "message": "Measure Deleted"
+   }
+
+====Get Health Measure list by type and user
+* Request: GET /data/measure/type/{typeId}/user/{userId}
+* Require Authorization: Yes
+* Produces: application/json
+* Response:
+   [
+    {
+    "id": 3,
+    "value": 200,
+    "createdDate": "2016-02-08",
+    "hmType": {
+      "id": 3,
+      "name": "steps",
+      "units": "steps"
+    }
+  },
+  {
+    "id": 3,
+    "value": 200,
+    "createdDate": "2016-02-08",
+    "hmType": {
+      "id": 3,
+      "name": "steps",
+      "units": "steps"
+    }
+  }
+]
